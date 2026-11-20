@@ -32,7 +32,6 @@
 </ul>
 
 <strong>-</strong> Contributor:<ul>
-    <li>[dewobedil](https://steamcommunity.com/profiles/76561198081734787): Assisting me during development.</li>
     <li>[Tenko Nayami](https://steamcommunity.com/profiles/76561199802861487): Sourcing most plugins.</li>
 </ul>
 
