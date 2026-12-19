@@ -1,12 +1,17 @@
-# Files
+# Critical files.
 .env
 
-# Might be useful in future, but currently useless
+# Things to not include
 .archive
-
-# Valve's unused configs
+.old_cfgogl
 .bloat
-settings_default.scr
-user_default.scr
-valve.rc
+
+# Valve's built-in files (unnecessary but critical.)
 config_default.cfg
+
+# Same as line 8, but more broader.
+*.bak
+*.ekv
+*.txt
+*.scr
+*.rc
